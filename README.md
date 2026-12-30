@@ -10,14 +10,20 @@ Coming from an Electrical Engineering background, I'm building my career in Data
 **Tool:** Microsoft Excel  
 Data cleaning, statistical analysis, PivotTables, KPIs, visualizations and an interactive dashboard.
 
-[View Project](https://github.com/subhadip-gorai/National-Air-Quality-Data-Analysis-Excel)
+[View Project](https://github.com/subhadip-gorai/National-Air-Quality-Data-Analysis)
+
+### 📊 India_CPI_Inflation_Analysis
+**Tool:** Microsoft Excel
+Data cleaning, statistical analysis, KPIs, visualizations and an interactive dashboard.
+
+[View Project](https://github.com/subhadip-gorai/India-CPI-Inflation-Analysis)
 
 ## 📚 Practice and Learning
 
 - Excel Data Analytics Practice
 - SQL Data Analytics Practice
 - Python Data Analytics Practice
-- Power BI Practice *(coming soon)*
+- Power BI Practice
 
 ## 🛠️ Skills
 
